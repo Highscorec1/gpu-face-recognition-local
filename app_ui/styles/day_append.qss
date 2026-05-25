@@ -1,0 +1,8 @@
+#VideoPreview {
+    background: #0f172a;
+    color: #94a3b8;
+    border: 2px solid #e2e8f0;
+    border-radius: 18px;
+    font-size: 16pt;
+    font-weight: 800;
+}

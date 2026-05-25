@@ -1,0 +1,273 @@
+/* Tema único: noche simple inspirado en interfaces tipo Discord.
+   Objetivo: menos colores, mejor lectura y botones más predecibles. */
+QMainWindow {
+    background: #1e1f22;
+}
+
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+    color: #dbdee1;
+    background: #1e1f22;
+}
+
+#Sidebar {
+    background: #2b2d31;
+    border-right: 1px solid #1a1b1e;
+}
+
+#AppTitle {
+    font-size: 22pt;
+    font-weight: 900;
+    color: #f2f3f5;
+    padding-bottom: 0px;
+}
+
+#AppSubtitle {
+    font-size: 9pt;
+    color: #949ba4;
+    padding-bottom: 8px;
+}
+
+#NavButton {
+    background: transparent;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: left;
+    color: #b5bac1;
+    font-weight: 650;
+}
+
+#NavButton:hover {
+    background: #35373c;
+    color: #f2f3f5;
+}
+
+#NavButton:checked {
+    background: #404249;
+    color: #ffffff;
+}
+
+#ThemeButton {
+    background: #313338;
+    border: 1px solid #3f4147;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    color: #949ba4;
+}
+
+#StatusBadge {
+    background: #313338;
+    color: #b5bac1;
+    border: 1px solid #3f4147;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 700;
+}
+
+#StatusBadge[active="true"] {
+    background: #1f3a2e;
+    color: #c7f9d4;
+    border: 1px solid #2f6f4f;
+}
+
+#StatusBadge[active="false"] {
+    background: #313338;
+    color: #b5bac1;
+    border: 1px solid #3f4147;
+}
+
+#PageTitle {
+    font-size: 19pt;
+    font-weight: 800;
+    color: #f2f3f5;
+}
+
+#SectionTitle {
+    font-size: 12pt;
+    font-weight: 800;
+    color: #f2f3f5;
+}
+
+#HelpText {
+    color: #949ba4;
+    font-size: 9pt;
+}
+
+#SoftPanel {
+    background: #2b2d31;
+    border: 1px solid #3f4147;
+    border-radius: 12px;
+}
+
+#VideoPreview, #EventPreviewImage {
+    background: #1e1f22;
+    border: 1px solid #3f4147;
+    border-radius: 12px;
+    color: #949ba4;
+}
+
+QLabel {
+    color: #dbdee1;
+    background: transparent;
+}
+
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox, QDateEdit {
+    background: #1e1f22;
+    border: 1px solid #3f4147;
+    border-radius: 8px;
+    padding: 7px 9px;
+    color: #f2f3f5;
+    min-height: 22px;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #5865f2;
+}
+
+QComboBox::drop-down, QDateEdit::drop-down {
+    border: 0;
+    width: 22px;
+}
+
+QPushButton {
+    background: #313338;
+    border: 1px solid #3f4147;
+    border-radius: 8px;
+    padding: 8px 13px;
+    color: #dbdee1;
+    font-weight: 700;
+}
+
+QPushButton:hover {
+    background: #383a40;
+    border: 1px solid #555861;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background: #25262a;
+}
+
+QPushButton:disabled {
+    background: #2b2d31;
+    color: #6d737c;
+    border: 1px solid #34363b;
+}
+
+#PrimaryButton {
+    background: #5865f2;
+    color: white;
+    border: 1px solid #5865f2;
+    font-weight: 800;
+}
+
+#PrimaryButton:hover {
+    background: #4752c4;
+    border: 1px solid #4752c4;
+}
+
+#DangerButton {
+    background: #3a2a2d;
+    color: #ffb4bd;
+    border: 1px solid #704148;
+    font-weight: 800;
+}
+
+#DangerButton:hover {
+    background: #4a2f34;
+    color: #ffd6dc;
+    border: 1px solid #8f4f59;
+}
+
+QTableWidget {
+    background: #1e1f22;
+    alternate-background-color: #242529;
+    border: 1px solid #3f4147;
+    border-radius: 12px;
+    gridline-color: #2f3035;
+    color: #dbdee1;
+    selection-background-color: #404249;
+    selection-color: #ffffff;
+}
+
+QTableWidget::item {
+    padding: 6px;
+    border: 0;
+}
+
+QTableWidget::item:selected {
+    background: #404249;
+    color: #ffffff;
+}
+
+QHeaderView::section {
+    background: #2b2d31;
+    color: #b5bac1;
+    border: 0;
+    border-bottom: 1px solid #3f4147;
+    padding: 8px;
+    font-weight: 800;
+}
+
+QTextEdit {
+    background: #1e1f22;
+    border: 1px solid #3f4147;
+    border-radius: 12px;
+    color: #dbdee1;
+    font-family: "Consolas";
+    font-size: 9pt;
+    padding: 8px;
+}
+
+QCheckBox {
+    color: #dbdee1;
+    font-weight: 600;
+    background: transparent;
+}
+
+QScrollBar:vertical {
+    background: #1e1f22;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #3f4147;
+    border-radius: 5px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #555861;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+#MetricNumber {
+    font-size: 30px;
+    font-weight: 900;
+    color: #ffffff;
+    background: transparent;
+}
+
+#MetricText {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #dbdee1;
+    background: transparent;
+}
+
+QScrollArea {
+    background: transparent;
+    border: 0;
+}
+
+QSplitter::handle {
+    background: #2b2d31;
+    width: 4px;
+}

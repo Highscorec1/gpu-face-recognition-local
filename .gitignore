@@ -1,0 +1,135 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Configuración local / secretos
+.env
+.env.*
+*.local
+config/local.*
+settings.local.*
+
+# =========================
+# Datos sensibles / ejecución local
+# =========================
+
+# Base de datos local
+data/database/
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+
+# Backups
+backups/
+data/backups/
+
+# Fotos biométricas locales
+data/rostros_autorizados/
+
+# Grabaciones locales
+data/grabaciones/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.webm
+
+# Eventos, reportes, exports y resultados generados
+resultados/eventos/
+resultados/reportes/
+resultados/grabaciones/
+resultados/exports/
+data/exports/
+
+# Capturas / imágenes generadas
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# Logs
+*.log
+logs/
+
+# Archivos generados de auditoría interna
+estructura_proyecto.txt
+auditoria_*.txt
+auditoria_*.csv
+
+# =========================
+# Modelos / pesos pesados
+# =========================
+*.onnx
+*.pt
+*.pth
+*.engine
+*.trt
+*.weights
+*.bin
+
+# =========================
+# Office / exportaciones sensibles
+# =========================
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# =========================
+# Build / distribución
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# Sistema / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Excepciones seguras para GitHub / Codex
+# =========================
+
+# Assets seguros de la aplicación
+!app_ui/assets/
+!app_ui/assets/*.png
+!app_ui/assets/*.ico
+!app_ui/assets/*.svg
+!app_ui/assets/*.jpg
+!app_ui/assets/*.jpeg
+
+# Documentación pública
+!docs/
+!docs/*.pdf
+!docs/*.md
+!README.md
+!README_*.md
+
+# Ejemplos sin datos reales
+!data/evaluacion_manual_ejemplo.csv
+!data/ejemplos/
+!data/ejemplos/*.csv

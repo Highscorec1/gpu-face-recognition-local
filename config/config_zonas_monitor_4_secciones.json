@@ -1,0 +1,45 @@
+{
+  "descripcion": "Configuracion de 4 zonas para monitor NVR en mosaico 2x2",
+  "resolucion_base": {
+    "ancho": 1920,
+    "alto": 1080
+  },
+  "zonas": [
+    {
+      "nombre": "Ingreso superior izquierdo",
+      "monitor": 1,
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 540,
+      "activa": true
+    },
+    {
+      "nombre": "Ingreso superior derecho",
+      "monitor": 1,
+      "x": 960,
+      "y": 0,
+      "w": 960,
+      "h": 540,
+      "activa": true
+    },
+    {
+      "nombre": "Ingreso inferior izquierdo",
+      "monitor": 1,
+      "x": 0,
+      "y": 540,
+      "w": 960,
+      "h": 540,
+      "activa": true
+    },
+    {
+      "nombre": "Ingreso inferior derecho",
+      "monitor": 1,
+      "x": 960,
+      "y": 540,
+      "w": 960,
+      "h": 540,
+      "activa": true
+    }
+  ]
+}
